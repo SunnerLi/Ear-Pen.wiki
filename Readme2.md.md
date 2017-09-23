@@ -1,5 +1,8 @@
 # Ear-Pen
 
+[![Packagist](https://img.shields.io/badge/Python-3.5-blue.svg)]()
+[![Packagist](https://img.shields.io/badge/Numpy-1.13.1-blue.svg)]()
+
 <p align="center">
   <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg" width=195 height=260/>
   <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/tag/1.png" width=195 height=260/>
