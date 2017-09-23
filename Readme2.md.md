@@ -2,11 +2,8 @@
 
 <p align="center">
   <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg" width=195 height=260/>
-  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg" width=195 height=260/>
+  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/tag/1.png" width=195 height=260/>
 </p> 
-
-![](https://github.com/SunnerLi/Ear-Pen/blob/master/train/tag/1.png)
-
 
 Abstract
 ---
