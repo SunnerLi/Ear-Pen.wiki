@@ -1,6 +1,8 @@
 # Ear-Pen
 
-![](https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg)
+<p align="center">
+  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg" width=260 height=195/>
+</p> 
 ![](https://github.com/SunnerLi/Ear-Pen/blob/master/train/tag/1.png)
 
 
