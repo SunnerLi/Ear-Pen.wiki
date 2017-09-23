@@ -14,6 +14,5 @@ This is a simple repository which contain the fundamental information of Ear-Pen
 
 Usage
 ---
-```
-$ python build.py
-```
+If you're first here, or want to generate the data file, please go to `generate` folder to see the detail.    
+If you want to see how to use the API, please go to `load` folder to see the detail.    
