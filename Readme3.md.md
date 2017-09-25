@@ -6,7 +6,7 @@
 Usage
 ---
 You should create the `.h5` dataset file by [here](https://github.com/SunnerLi/Ear-Pen/wiki/Readme2.md)    
-Next, you should move the all program in this folder to your work folder. The file you should move is `ear_pen.py`, `utils.py` and the dataset file `ear_pen.h5`. The folder tree will be like this:    
+Next, you should move the all program in this folder to your work folder. The files you should move include `ear_pen.py`, `utils.py` and the dataset file `ear_pen.h5`. The folder tree will be like this:    
 ```
 --+
   |
