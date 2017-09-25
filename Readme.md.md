@@ -4,8 +4,8 @@
 [![Packagist](https://img.shields.io/badge/Numpy-1.13.1-blue.svg)]()
 
 <p align="center">
-  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/img/1.jpg" width=195 height=260/>
-  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/train/tag/1.png" width=195 height=260/>
+  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/generate/train/img/1.jpg" width=195 height=260/>
+  <img src="https://github.com/SunnerLi/Ear-Pen/blob/master/generate/train/tag/1.jpg" width=195 height=260/>
 </p> 
 
 Abstract
