@@ -20,3 +20,4 @@ Next, you should move the all program in this folder to your work folder. The fi
   |
   ...
 ```
+The simple usage of API is shown in `main.py`.    
